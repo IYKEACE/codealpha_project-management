@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PM Tool — Trello Clone (Connectable)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="left">
+      <h1 class="brand">PM Tool</h1>
+      <div class="project-controls">
+        <select id="projectSelect" aria-label="Select project"></select>
+        <button id="newProjectBtn" class="btn small">+ New</button>
+        <button id="deleteProjectBtn" class="btn danger small" title="Delete selected project">Delete</button>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="user">Ugo <span class="avatar">UG</span></div>
+    </div>
+  </header>
+
+  <main class="board-area">
+    <div id="board" class="board"></div>
+    <button id="addListBtn" class="add-list">+ Add another list</button>
+  </main>
+
+  <!-- Card Modal -->
+  <div id="cardModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="panel">
+      <h3 id="modalTitle">Add Card</h3>
+      <input id="cardTitle" placeholder="Card title" />
+      <textarea id="cardDesc" rows="4" placeholder="Description (optional)"></textarea>
+      <div class="modal-actions">
+        <button id="saveCardBtn" class="btn">Save</button>
+        <button id="cancelCardBtn" class="btn secondary">Cancel</button>
+        <button id="deleteCardBtn" class="btn danger hidden">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
